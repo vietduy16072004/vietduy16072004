@@ -11,17 +11,17 @@
 # 💻 My Tools
 <div>  
   <h2>🚀 Languages & Frameworks</h2>
-  <img align="center" alt="Duy-CSharp" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="Duy-Dotnet" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg">
-  <img align="center" alt="Duy-Java" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img align="center" alt="Duy-PHP" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
-  <img align="center" alt="Duy-Laravel" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg">
-  <img align="center" alt="Duy-Python" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+  <img align="center" alt="Duy-CSharp" title="C#" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
+  <img align="center" alt="Duy-Dotnet" title=".NET" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg">
+  <img align="center" alt="Duy-Java" title="Java" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
+  <img align="center" alt="Duy-PHP" title="PHP" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
+  <img align="center" alt="Duy-Laravel" title="Laravel" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg">
+  <img align="center" alt="Duy-Python" title="Python" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
   <img align="center" alt="Duy-PyQt5" title="PyQt5" height="50" width="50" src="./assets/tools/pyqt5.png" />
-  <img align="center" alt="Duy-Angular" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg">
-  <img align="center" alt="Duy-React" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Duy-NestJS" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg">
-  <img align="center" alt="Duy-Flutter" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg">
+  <img align="center" alt="Duy-Angular" title="Angular" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg">
+  <img align="center" alt="Duy-React" title="React" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
+  <img align="center" alt="Duy-NestJS" title="NestJS" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg">
+  <img align="center" alt="Duy-Flutter" title="Flutter" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg">
   <img align="center" alt="Duy-TypeScript" title="TypeScript" height="50" width="50" src="./assets/tools/typescript.png" />
   <img align="center" alt="Duy-JavaScript" title="JavaScript" height="50" width="50" src="./assets/tools/javascript.png" />
   <img align="center" alt="Duy-Dart" title="Dart" height="50" width="50" src="./assets/tools/dart.png" />
@@ -32,20 +32,20 @@
   <img align="center" alt="Duy-RxJS" title="RxJS" height="50" width="50" src="./assets/tools/rxjs.png" />
 
   <h2>🗄️ Database & Storage</h2>
-  <img align="center" alt="Duy-MSSQL" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" />
-  <img align="center" alt="Duy-MySQL" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" />
-  <img align="center" alt="Duy-PostgreSQL" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" />
-  <img align="center" alt="Duy-MongoDB" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" />
-  <img align="center" alt="Duy-Redis" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" />
-  <img align="center" alt="Duy-MinIO" height="50" width="50" src="https://cdn.simpleicons.org/minio/C72E49" />
+  <img align="center" alt="Duy-MSSQL" title="Microsoft SQL Server" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" />
+  <img align="center" alt="Duy-MySQL" title="MySQL" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" />
+  <img align="center" alt="Duy-PostgreSQL" title="PostgreSQL" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" />
+  <img align="center" alt="Duy-MongoDB" title="MongoDB" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" />
+  <img align="center" alt="Duy-Redis" title="Redis" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" />
+  <img align="center" alt="Duy-MinIO" title="MinIO" height="50" width="50" src="https://cdn.simpleicons.org/minio/C72E49" />
   <img align="center" alt="Duy-Dapper" title="Dapper" height="50" width="50" src="./assets/tools/dapper.png" />
 
   <h2>⚙️ Integration & Automation</h2>
-  <img align="center" alt="Duy-SignalR" height="50" width="50" src="https://cdn.simpleicons.org/dotnet/512BD4" />
-  <img align="center" alt="Duy-RabbitMQ" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rabbitmq/rabbitmq-original.svg" />
-  <img align="center" alt="Duy-N8n" height="50" width="50" src="https://cdn.simpleicons.org/n8n/EA4B71" />
-  <img align="center" alt="Duy-MCP" height="50" width="50" src="https://cdn.simpleicons.org/modelcontextprotocol/000000" />
-  <img align="center" alt="Duy-Ollama" height="50" width="50" src="https://cdn.simpleicons.org/ollama/000000" />
+  <img align="center" alt="Duy-SignalR" title="SignalR" height="50" width="50" src="https://cdn.simpleicons.org/dotnet/512BD4" />
+  <img align="center" alt="Duy-RabbitMQ" title="RabbitMQ" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rabbitmq/rabbitmq-original.svg" />
+  <img align="center" alt="Duy-N8n" title="n8n" height="50" width="50" src="https://cdn.simpleicons.org/n8n/EA4B71" />
+  <img align="center" alt="Duy-MCP" title="Model Context Protocol (MCP)" height="50" width="50" src="https://cdn.simpleicons.org/modelcontextprotocol/000000" />
+  <img align="center" alt="Duy-Ollama" title="Ollama" height="50" width="50" src="https://cdn.simpleicons.org/ollama/000000" />
   <img align="center" alt="Duy-Firebase" title="Firebase" height="50" width="50" src="./assets/tools/firebase.png" />
   <img align="center" alt="Duy-Twilio" title="Twilio" height="50" width="50" src="./assets/tools/twilio.png" />
   <img align="center" alt="Duy-GetStream" title="GetStream" height="50" width="50" src="./assets/tools/getstream.png" />
@@ -59,11 +59,11 @@
   <img align="center" alt="Duy-Whisper" title="Whisper (faster-whisper)" height="50" width="50" src="./assets/tools/whisper.png" />
 
   <h2>☁️ Cloud & DevOps</h2>
-  <img align="center" alt="Duy-AWS" height="50" width="50" src="./assets/aws.svg"/>
-  <img align="center" alt="Duy-Docker" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg"/>
-  <img align="center" alt="Duy-Git" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"/>
-  <img align="center" alt="Duy-GitHub" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg"/>
-  <img align="center" alt="Duy-GitHubActions" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg"/>
+  <img align="center" alt="Duy-AWS" title="Amazon Web Services (AWS)" height="50" width="50" src="./assets/aws.svg"/>
+  <img align="center" alt="Duy-Docker" title="Docker" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg"/>
+  <img align="center" alt="Duy-Git" title="Git" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"/>
+  <img align="center" alt="Duy-GitHub" title="GitHub" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg"/>
+  <img align="center" alt="Duy-GitHubActions" title="GitHub Actions" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg"/>
   <img align="center" alt="Duy-Gradle" title="Gradle" height="50" width="50" src="./assets/tools/gradle.png" />
 
   <h2>📱 Mobile Development</h2>
