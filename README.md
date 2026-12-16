@@ -43,7 +43,7 @@
   <img align="center" alt="Duy-GeminiAI" height="50" width="50" src="https://cdn.simpleicons.org/googlegemini/8E75B2" />
 
   <h2>☁️ Cloud & DevOps</h2>
-  <img align="center" alt="Duy-AWS" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"/>
+  <img align="center" alt="Duy-AWS" height="50" width="50" src="./assets/aws.svg"/>
   <img align="center" alt="Duy-Docker" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg"/>
   <img align="center" alt="Duy-Git" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"/>
   <img align="center" alt="Duy-GitHub" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg"/>
