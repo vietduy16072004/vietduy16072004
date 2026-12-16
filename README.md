@@ -1,6 +1,6 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=512BD4&height=120&section=header&text=Nguyen%20Viet%20Duy&fontSize=50&fontColor=ffffff"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=2000&color=512BD4&width=800&lines=Hello%2C+I+am+Viet+Duy%21;Software+Engineer+%7C+Full-Stack+%26+AI+Automation;I+build+.NET+APIs%2C+Angular+web+apps%2C+and+Flutter+mobile+apps;I+automate+workflows+with+n8n+and+connect+AI+tools+via+MCP;Always+Learning%2C+Always+Building)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Roboto+Condensed&size=24&weight=500&pause=2000&color=512BD4&width=608&lines=Hello%2C+I+am+Viet+Duy%21;Software+Engineer+%7C+Full-Stack+%26+AI+Automation;I+build+.NET+APIs%2C+Angular+web+apps%2C+and+Flutter+mobile+apps;I+automate+workflows+with+n8n+and+connect+AI+tools+via+MCP;Always+Learning%2C+Always+Building)](https://git.io/typing-svg)
 
 ## 
 🎯 **Objective:**
@@ -85,15 +85,15 @@
 
 ## GitHub Activity
 
-Public contributions from Dec 14, 2025 to Dec 16, 2026 · Snapshot at 6 PM GMT+7
+Public contributions over the past year · [Daily updates](https://github.com/vietduy16072004/vietduy16072004/actions/workflows/activity.yml)
 
 <table>
   <tr>
-    <td width="50%"><img width="100%" src="./assets/profile/stats.png" alt="61 commits, 29 pull requests, 0 issues, 6 repositories with commits and 0 stars earned"></td>
-    <td width="50%"><img width="100%" src="./assets/profile/languages.png" alt="Code by bytes across seven public non-fork repositories, led by C# at 37.72%, JavaScript at 19.93% and TypeScript at 14.45%"></td>
+    <td width="50%"><img width="100%" src="./assets/profile/stats.svg" alt="Public GitHub activity and stars earned"></td>
+    <td width="50%"><img width="100%" src="./assets/profile/languages.svg" alt="Language share by bytes across public non-fork repositories"></td>
   </tr>
   <tr>
-    <td width="50%"><img width="100%" src="./assets/profile/streaks.png" alt="96 public contributions including six repository creations, a one-day current streak and a six-day longest streak"></td>
+    <td width="50%"><img width="100%" src="./assets/profile/streaks.svg" alt="Public contributions and current and longest streaks"></td>
     <td width="50%"><a href="https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ"><img width="100%" src="./assets/profile/spotify.png" alt="Listen to Coming Up Roses by Harry Styles on Spotify"></a></td>
   </tr>
 </table>
