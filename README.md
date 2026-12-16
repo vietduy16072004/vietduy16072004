@@ -25,6 +25,14 @@
   <img align="center" alt="Duy-React" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
   <img align="center" alt="Duy-NestJS" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg">
   <img align="center" alt="Duy-Flutter" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg">
+  <img align="center" alt="Duy-TypeScript" title="TypeScript" height="50" width="50" src="./assets/tools/typescript.png" />
+  <img align="center" alt="Duy-JavaScript" title="JavaScript" height="50" width="50" src="./assets/tools/javascript.png" />
+  <img align="center" alt="Duy-Dart" title="Dart" height="50" width="50" src="./assets/tools/dart.png" />
+  <img align="center" alt="Duy-HTML5" title="HTML5" height="50" width="50" src="./assets/tools/html5.png" />
+  <img align="center" alt="Duy-CSS3" title="CSS3" height="50" width="50" src="./assets/tools/css3.png" />
+  <img align="center" alt="Duy-Sass" title="Sass" height="50" width="50" src="./assets/tools/sass.png" />
+  <img align="center" alt="Duy-Bootstrap" title="Bootstrap" height="50" width="50" src="./assets/tools/bootstrap.png" />
+  <img align="center" alt="Duy-RxJS" title="RxJS" height="50" width="50" src="./assets/tools/rxjs.png" />
 
   <h2>🗄️ Database & Storage</h2>
   <img align="center" alt="Duy-MSSQL" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" />
@@ -33,6 +41,7 @@
   <img align="center" alt="Duy-MongoDB" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" />
   <img align="center" alt="Duy-Redis" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" />
   <img align="center" alt="Duy-MinIO" height="50" width="50" src="https://cdn.simpleicons.org/minio/C72E49" />
+  <img align="center" alt="Duy-Dapper" title="Dapper" height="50" width="50" src="./assets/tools/dapper.png" />
 
   <h2>⚙️ Integration & Automation</h2>
   <img align="center" alt="Duy-SignalR" height="50" width="50" src="https://cdn.simpleicons.org/dotnet/512BD4" />
@@ -41,6 +50,12 @@
   <img align="center" alt="Duy-MCP" height="50" width="50" src="https://cdn.simpleicons.org/modelcontextprotocol/000000" />
   <img align="center" alt="Duy-Ollama" height="50" width="50" src="https://cdn.simpleicons.org/ollama/000000" />
   <img align="center" alt="Duy-GeminiAI" height="50" width="50" src="https://cdn.simpleicons.org/googlegemini/8E75B2" />
+  <img align="center" alt="Duy-Firebase" title="Firebase" height="50" width="50" src="./assets/tools/firebase.png" />
+  <img align="center" alt="Duy-Twilio" title="Twilio" height="50" width="50" src="./assets/tools/twilio.png" />
+  <img align="center" alt="Duy-GetStream" title="GetStream" height="50" width="50" src="./assets/tools/getstream.png" />
+  <img align="center" alt="Duy-Stripe" title="Stripe" height="50" width="50" src="./assets/tools/stripe.png" />
+  <img align="center" alt="Duy-reCAPTCHA" title="reCAPTCHA" height="50" width="50" src="./assets/tools/recaptcha.png" />
+  <img align="center" alt="Duy-Azure-OpenAI" title="Azure OpenAI" height="50" width="50" src="./assets/tools/azure-openai.png" />
 
   <h2>☁️ Cloud & DevOps</h2>
   <img align="center" alt="Duy-AWS" height="50" width="50" src="./assets/aws.svg"/>
@@ -48,6 +63,25 @@
   <img align="center" alt="Duy-Git" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"/>
   <img align="center" alt="Duy-GitHub" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg"/>
   <img align="center" alt="Duy-GitHubActions" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg"/>
+  <img align="center" alt="Duy-Gradle" title="Gradle" height="50" width="50" src="./assets/tools/gradle.png" />
+  <img align="center" alt="Duy-npm" title="npm" height="50" width="50" src="./assets/tools/npm.png" />
+  <img align="center" alt="Duy-PowerShell" title="PowerShell" height="50" width="50" src="./assets/tools/powershell.png" />
+  <img align="center" alt="Duy-IIS" title="IIS" height="50" width="50" src="./assets/tools/iis.png" />
+
+  <h2>📱 Mobile Development</h2>
+  <img align="center" alt="Duy-Android" title="Android" height="50" width="50" src="./assets/tools/android.png" />
+  <img align="center" alt="Duy-iOS" title="iOS" height="50" width="50" src="./assets/tools/ios.png" />
+  <img align="center" alt="Duy-Android-Studio" title="Android Studio" height="50" width="50" src="./assets/tools/android-studio.png" />
+  <img align="center" alt="Duy-Firebase-Cloud-Messaging" title="Firebase Cloud Messaging" height="50" width="50" src="./assets/tools/firebase-cloud-messaging.png" />
+  <img align="center" alt="Duy-Firebase-Crashlytics" title="Firebase Crashlytics" height="50" width="50" src="./assets/tools/firebase-crashlytics.png" />
+  <img align="center" alt="Duy-MapLibre" title="MapLibre" height="50" width="50" src="./assets/tools/maplibre.png" />
+
+  <h2>🛠️ Development & Testing Tools</h2>
+  <img align="center" alt="Duy-Swagger" title="Swagger" height="50" width="50" src="./assets/tools/swagger.png" />
+  <img align="center" alt="Duy-ADB" title="ADB" height="50" width="50" src="./assets/tools/adb.png" />
+  <img align="center" alt="Duy-xUnit" title="xUnit" height="50" width="50" src="./assets/tools/xunit.png" />
+  <img align="center" alt="Duy-Flutter-Test" title="Flutter Test" height="50" width="50" src="./assets/tools/flutter-test.png" />
+  <img align="center" alt="Duy-OpenAI-Codex" title="OpenAI Codex" height="50" width="50" src="./assets/tools/openai-codex.png" />
 </div>
 
 <!-- ---
