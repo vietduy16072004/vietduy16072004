@@ -44,8 +44,8 @@
   <img align="center" alt="Duy-SignalR" title="SignalR" height="50" width="50" src="https://cdn.simpleicons.org/dotnet/512BD4" />
   <img align="center" alt="Duy-RabbitMQ" title="RabbitMQ" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rabbitmq/rabbitmq-original.svg" />
   <img align="center" alt="Duy-N8n" title="n8n" height="50" width="50" src="https://cdn.simpleicons.org/n8n/EA4B71" />
-  <img align="center" alt="Duy-MCP" title="Model Context Protocol (MCP)" height="50" width="50" src="https://cdn.simpleicons.org/modelcontextprotocol/000000" />
-  <img align="center" alt="Duy-Ollama" title="Ollama" height="50" width="50" src="https://cdn.simpleicons.org/ollama/000000" />
+  <img align="center" alt="Duy-MCP" title="Model Context Protocol (MCP)" height="50" width="50" src="./assets/tools/mcp.svg" />
+  <img align="center" alt="Duy-Ollama" title="Ollama" height="50" width="50" src="./assets/tools/ollama.svg" />
   <img align="center" alt="Duy-Firebase" title="Firebase" height="50" width="50" src="./assets/tools/firebase.png" />
   <img align="center" alt="Duy-Twilio" title="Twilio" height="50" width="50" src="./assets/tools/twilio.png" />
   <img align="center" alt="Duy-GetStream" title="GetStream" height="50" width="50" src="./assets/tools/getstream.png" />
@@ -62,7 +62,7 @@
   <img align="center" alt="Duy-AWS" title="Amazon Web Services (AWS)" height="50" width="50" src="./assets/aws.svg"/>
   <img align="center" alt="Duy-Docker" title="Docker" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg"/>
   <img align="center" alt="Duy-Git" title="Git" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"/>
-  <img align="center" alt="Duy-GitHub" title="GitHub" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg"/>
+  <img align="center" alt="Duy-GitHub" title="GitHub" height="50" width="50" src="./assets/tools/github.svg"/>
   <img align="center" alt="Duy-GitHubActions" title="GitHub Actions" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg"/>
   <img align="center" alt="Duy-Gradle" title="Gradle" height="50" width="50" src="./assets/tools/gradle.png" />
 
