@@ -21,6 +21,7 @@
   <img align="center" alt="Duy-PHP" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
   <img align="center" alt="Duy-Laravel" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg">
   <img align="center" alt="Duy-Python" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+  <img align="center" alt="Duy-PyQt5" title="PyQt5" height="50" width="50" src="./assets/tools/pyqt5.png" />
   <img align="center" alt="Duy-Angular" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg">
   <img align="center" alt="Duy-React" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
   <img align="center" alt="Duy-NestJS" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg">
@@ -49,13 +50,17 @@
   <img align="center" alt="Duy-N8n" height="50" width="50" src="https://cdn.simpleicons.org/n8n/EA4B71" />
   <img align="center" alt="Duy-MCP" height="50" width="50" src="https://cdn.simpleicons.org/modelcontextprotocol/000000" />
   <img align="center" alt="Duy-Ollama" height="50" width="50" src="https://cdn.simpleicons.org/ollama/000000" />
-  <img align="center" alt="Duy-GeminiAI" height="50" width="50" src="https://cdn.simpleicons.org/googlegemini/8E75B2" />
   <img align="center" alt="Duy-Firebase" title="Firebase" height="50" width="50" src="./assets/tools/firebase.png" />
   <img align="center" alt="Duy-Twilio" title="Twilio" height="50" width="50" src="./assets/tools/twilio.png" />
   <img align="center" alt="Duy-GetStream" title="GetStream" height="50" width="50" src="./assets/tools/getstream.png" />
   <img align="center" alt="Duy-Stripe" title="Stripe" height="50" width="50" src="./assets/tools/stripe.png" />
   <img align="center" alt="Duy-reCAPTCHA" title="reCAPTCHA" height="50" width="50" src="./assets/tools/recaptcha.png" />
-  <img align="center" alt="Duy-Azure-OpenAI" title="Azure OpenAI" height="50" width="50" src="./assets/tools/azure-openai.png" />
+
+  <h2>🧠 AI & Scientific Computing</h2>
+  <img align="center" alt="Duy-NumPy" title="NumPy" height="50" width="50" src="./assets/tools/numpy.png" />
+  <img align="center" alt="Duy-SciPy" title="SciPy" height="50" width="50" src="./assets/tools/scipy.png" />
+  <img align="center" alt="Duy-Hugging-Face" title="Hugging Face" height="50" width="50" src="./assets/tools/hugging-face.png" />
+  <img align="center" alt="Duy-Whisper" title="Whisper (faster-whisper)" height="50" width="50" src="./assets/tools/whisper.png" />
 
   <h2>☁️ Cloud & DevOps</h2>
   <img align="center" alt="Duy-AWS" height="50" width="50" src="./assets/aws.svg"/>
@@ -64,14 +69,10 @@
   <img align="center" alt="Duy-GitHub" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg"/>
   <img align="center" alt="Duy-GitHubActions" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg"/>
   <img align="center" alt="Duy-Gradle" title="Gradle" height="50" width="50" src="./assets/tools/gradle.png" />
-  <img align="center" alt="Duy-npm" title="npm" height="50" width="50" src="./assets/tools/npm.png" />
-  <img align="center" alt="Duy-PowerShell" title="PowerShell" height="50" width="50" src="./assets/tools/powershell.png" />
-  <img align="center" alt="Duy-IIS" title="IIS" height="50" width="50" src="./assets/tools/iis.png" />
 
   <h2>📱 Mobile Development</h2>
   <img align="center" alt="Duy-Android" title="Android" height="50" width="50" src="./assets/tools/android.png" />
   <img align="center" alt="Duy-iOS" title="iOS" height="50" width="50" src="./assets/tools/ios.png" />
-  <img align="center" alt="Duy-Android-Studio" title="Android Studio" height="50" width="50" src="./assets/tools/android-studio.png" />
   <img align="center" alt="Duy-Firebase-Cloud-Messaging" title="Firebase Cloud Messaging" height="50" width="50" src="./assets/tools/firebase-cloud-messaging.png" />
   <img align="center" alt="Duy-Firebase-Crashlytics" title="Firebase Crashlytics" height="50" width="50" src="./assets/tools/firebase-crashlytics.png" />
   <img align="center" alt="Duy-MapLibre" title="MapLibre" height="50" width="50" src="./assets/tools/maplibre.png" />
@@ -84,19 +85,19 @@
   <img align="center" alt="Duy-OpenAI-Codex" title="OpenAI Codex" height="50" width="50" src="./assets/tools/openai-codex.png" />
 </div>
 
-<!-- ---
-
-# 📊 GitHub Stats:
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vietduy16072004&show_icons=true&theme=radical&include_all_commits=true&count_private=true" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=vietduy16072004&layout=compact&langs_count=6&theme=radical" height="150" alt="languages graph" />
-</div> -->
-
 ---
 
-# 📬 How to contact me
-<div> 
-  <a href="https://www.linkedin.com/in/vi%E1%BB%87t-duy-228b62287/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://web.facebook.com/nguyen.duy.dvn" target="_blank"><img src="https://img.shields.io/badge/Facebook-%231877F2?style=for-the-badge&logo=facebook&logoColor=white"></a>
-  <a href="mailto:luftmensh16072004@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</div>
+## GitHub Activity
+
+Public contributions from Dec 14, 2025 to Dec 16, 2026 · Snapshot at 6 PM GMT+7
+
+<table>
+  <tr>
+    <td width="50%"><img width="100%" src="./assets/profile/stats.png" alt="61 commits, 29 pull requests, 0 issues, 6 repositories with commits and 0 stars earned"></td>
+    <td width="50%"><img width="100%" src="./assets/profile/languages.png" alt="Code by bytes across seven public non-fork repositories, led by C# at 37.72%, JavaScript at 19.93% and TypeScript at 14.45%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img width="100%" src="./assets/profile/streaks.png" alt="96 public contributions including six repository creations, a one-day current streak and a six-day longest streak"></td>
+    <td width="50%"><a href="https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ"><img width="100%" src="./assets/profile/spotify.png" alt="Listen to Coming Up Roses by Harry Styles on Spotify"></a></td>
+  </tr>
+</table>
