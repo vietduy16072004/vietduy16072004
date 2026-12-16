@@ -78,7 +78,6 @@
   <img align="center" alt="Duy-ADB" title="ADB" height="50" width="50" src="./assets/tools/adb.png" />
   <img align="center" alt="Duy-xUnit" title="xUnit" height="50" width="50" src="./assets/tools/xunit.png" />
   <img align="center" alt="Duy-Flutter-Test" title="Flutter Test" height="50" width="50" src="./assets/tools/flutter-test.png" />
-  <img align="center" alt="Duy-OpenAI-Codex" title="OpenAI Codex" height="50" width="50" src="./assets/tools/openai-codex.png" />
 </div>
 
 ---
