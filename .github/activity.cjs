@@ -120,7 +120,9 @@ const icon = (key, x, y, color) =>
   ') scale(.86)">' +
   glyphs[key].replaceAll("currentColor", color) +
   "</g>";
-function card(name, body) {
+const summaries = new Map();
+function card(name, body, summary) {
+  summaries.set(name, summary);
   const svg =
     '<svg xmlns="http://www.w3.org/2000/svg" width="500" height="246" font-family="Segoe UI,Arial,sans-serif"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#201945"/><stop offset="1" stop-color="#0d1121"/></linearGradient><linearGradient id="line"><stop stop-color="#8151ff"/><stop offset="1" stop-color="#79c8ff"/></linearGradient></defs>' +
     box(0, 0, 500, 246, "url(#bg)", 18) +
@@ -157,7 +159,11 @@ s +=
   txt(390, 131, Math.round(share * 100) + "%", 32, white, 700, "middle") +
   txt(390, 153, "commits", 15, dim, 400, "middle") +
   txt(390, 219, "Commits + PRs", 16, dim, 400, "middle");
-card("stats", s);
+card(
+  "stats",
+  s,
+  metrics.map(([, label, value]) => label + " " + value).join(", "),
+);
 s =
   txt(26, 40, "Most Used Languages", 25, purple, 700) +
   txt(
@@ -190,7 +196,16 @@ list.forEach(([l, n], i) => {
     txt(X + 201, Y, (p * 100).toFixed(2) + "%", 17, dim, 600, "end");
   x += w;
 });
-card("languages", s);
+card(
+  "languages",
+  s,
+  "Public code by bytes, " +
+    list
+      .map(
+        ([name, bytes]) => name + " " + ((100 * bytes) / sum).toFixed(2) + "%",
+      )
+      .join(", "),
+);
 s =
   txt(26, 40, "Contribution Streaks", 25, purple, 700) +
   box(165, 78, 1, 110, "#444268") +
@@ -214,4 +229,30 @@ s =
       "middle",
     );
 });
-card("streaks", s);
+card(
+  "streaks",
+  s,
+  [
+    total + " public contributions",
+    "current streak in days " + runs.at(-1).length,
+    "longest streak in days " + Math.max(...runs.map((run) => run.length)),
+  ].join(", "),
+);
+
+// External SVG labels are unavailable to readers of the containing HTML.
+let readme = fs.readFileSync("README.md", "utf8");
+for (const [name, summary] of summaries) {
+  const prefix = 'src="./assets/profile/' + name + '.svg" alt="';
+  const start = readme.indexOf(prefix);
+  if (start < 0) throw Error("Missing README card: " + name);
+  const offset = start + prefix.length;
+  const end = readme.indexOf('"', offset);
+  if (end < 0 || readme.slice(offset, end).includes("\n")) {
+    throw Error("Invalid alt text for " + name);
+  }
+  readme =
+    readme.slice(0, offset) +
+    escapeXml(summary).replaceAll('"', "&quot;") +
+    readme.slice(end);
+}
+fs.writeFileSync("README.md", readme);
