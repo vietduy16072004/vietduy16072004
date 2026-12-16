@@ -1,10 +1,6 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=512BD4&height=120&section=header&text=Nguyen%20Viet%20Duy&fontSize=50&fontColor=ffffff"/>
 
-<div>
-🚀👨🏻‍💻 Software Engineer | Full-Stack & AI Automation
-  
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=512BD4&width=435&lines=Hello,+I+am+Viet+Duy!;Software+Engineer;.NET+%7C+Web+%7C+Mobile+%7C+Real-Time+Systems;AI+Automation+%7C+n8n+%7C+MCP;Always+Learning,+Always+Building)](https://git.io/typing-svg)
-</div>
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=2000&color=512BD4&width=800&lines=Hello%2C+I+am+Viet+Duy%21;Software+Engineer+%7C+Full-Stack+%26+AI+Automation;I+build+.NET+APIs%2C+Angular+web+apps%2C+and+Flutter+mobile+apps;I+automate+workflows+with+n8n+and+connect+AI+tools+via+MCP;Always+Learning%2C+Always+Building)](https://git.io/typing-svg)
 
 ## 
 🎯 **Objective:**
