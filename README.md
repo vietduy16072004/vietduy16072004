@@ -88,11 +88,11 @@ Public contributions over the past year · [Daily updates](https://github.com/vi
 
 <table>
   <tr>
-    <td width="50%"><img width="100%" src="./assets/profile/stats.svg" alt="Commits 73, Pull requests 37, Issues 1, Repos with commits 7, Stars earned 0"></td>
-    <td width="50%"><img width="100%" src="./assets/profile/languages.svg" alt="Public code by bytes, C# 37.72%, JavaScript 19.93%, TypeScript 14.45%, Dart 6.50%, HTML 5.13%, Python 4.52%, Blade 4.13%, Other 7.63%"></td>
+    <td width="50%"><img width="100%" src="./assets/profile/stats.svg" alt="Commits 168, Pull requests 132, Issues 1, Repos with commits 7, Stars earned 7"></td>
+    <td width="50%"><img width="100%" src="./assets/profile/languages.svg" alt="Public code by bytes, C# 34.49%, JavaScript 21.34%, TypeScript 13.85%, Dart 6.23%, PHP 5.80%, HTML 4.93%, Blade 4.83%, Other 8.54%"></td>
   </tr>
   <tr>
-    <td width="50%"><img width="100%" src="./assets/profile/streaks.svg" alt="117 public contributions, current streak in days 1, longest streak in days 7"></td>
+    <td width="50%"><img width="100%" src="./assets/profile/streaks.svg" alt="307 public contributions, current streak in days 2, longest streak in days 7"></td>
     <td width="50%"><a href="https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ"><img width="100%" src="./assets/profile/spotify.png" alt="Listen to Coming Up Roses by Harry Styles on Spotify"></a></td>
   </tr>
 </table>
