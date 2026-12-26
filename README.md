@@ -27,7 +27,6 @@
   <img align="center" alt="Duy-Dart" title="Dart" height="50" width="50" src="./assets/tools/dart.png" />
   <img align="center" alt="Duy-HTML5" title="HTML5" height="50" width="50" src="./assets/tools/html5.png" />
   <img align="center" alt="Duy-CSS3" title="CSS3" height="50" width="50" src="./assets/tools/css3.png" />
-  <img align="center" alt="Duy-RxJS" title="RxJS" height="50" width="50" src="./assets/tools/rxjs.png" />
 
   <h2>🗄️ Database & Storage</h2>
   <img align="center" alt="Duy-MSSQL" title="Microsoft SQL Server" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" />
