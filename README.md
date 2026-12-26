@@ -4,7 +4,7 @@
 
 ## 
 🎯 **Objective:**
-> I am an early-career Software Engineer with a strong .NET foundation, building backend and full-stack applications with ASP.NET Core, Angular, and React, alongside Flutter mobile development. I enjoy solving real engineering problems through REST APIs, system integration, real-time features with SignalR, and data solutions spanning relational and NoSQL databases. I am also developing practical skills in Docker, cloud and infrastructure fundamentals, and AI automation with n8n, MCP, and local/cloud AI integrations. I learn quickly and continually expand how I design, connect, and improve useful software systems.
+> I am an early-career software engineer with a strong foundation in .NET. I build web applications with ASP.NET Core, Angular, and React, mobile apps with Flutter, and desktop applications with Rust. I enjoy connecting systems through REST APIs, delivering real-time updates with SignalR, and working with relational and NoSQL databases. My goal is to deepen my skills in Docker and cloud infrastructure while using n8n and MCP to automate workflows with local and cloud-based AI tools.
 
 ---
 
@@ -50,12 +50,6 @@
   <img align="center" alt="Duy-Stripe" title="Stripe" height="50" width="50" src="./assets/tools/stripe.png" />
   <img align="center" alt="Duy-reCAPTCHA" title="reCAPTCHA" height="50" width="50" src="./assets/tools/recaptcha.png" />
 
-  <h2>🧠 AI & Scientific Computing</h2>
-  <img align="center" alt="Duy-NumPy" title="NumPy" height="50" width="50" src="./assets/tools/numpy.png" />
-  <img align="center" alt="Duy-SciPy" title="SciPy" height="50" width="50" src="./assets/tools/scipy.png" />
-  <img align="center" alt="Duy-Hugging-Face" title="Hugging Face" height="50" width="50" src="./assets/tools/hugging-face.png" />
-  <img align="center" alt="Duy-Whisper" title="Whisper (faster-whisper)" height="50" width="50" src="./assets/tools/whisper.png" />
-
   <h2>☁️ Cloud & DevOps</h2>
   <img align="center" alt="Duy-AWS" title="Amazon Web Services (AWS)" height="50" width="50" src="./assets/aws.svg"/>
   <img align="center" alt="Duy-Docker" title="Docker" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg"/>
@@ -64,18 +58,6 @@
   <img align="center" alt="Duy-GitHubActions" title="GitHub Actions" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg"/>
   <img align="center" alt="Duy-Gradle" title="Gradle" height="50" width="50" src="./assets/tools/gradle.png" />
 
-  <h2>📱 Mobile Development</h2>
-  <img align="center" alt="Duy-Android" title="Android" height="50" width="50" src="./assets/tools/android.png" />
-  <img align="center" alt="Duy-iOS" title="iOS" height="50" width="50" src="./assets/tools/ios.png" />
-  <img align="center" alt="Duy-Firebase-Cloud-Messaging" title="Firebase Cloud Messaging" height="50" width="50" src="./assets/tools/firebase-cloud-messaging.png" />
-  <img align="center" alt="Duy-Firebase-Crashlytics" title="Firebase Crashlytics" height="50" width="50" src="./assets/tools/firebase-crashlytics.png" />
-  <img align="center" alt="Duy-MapLibre" title="MapLibre" height="50" width="50" src="./assets/tools/maplibre.png" />
-
-  <h2>🛠️ Development & Testing Tools</h2>
-  <img align="center" alt="Duy-Swagger" title="Swagger" height="50" width="50" src="./assets/tools/swagger.png" />
-  <img align="center" alt="Duy-ADB" title="ADB" height="50" width="50" src="./assets/tools/adb.png" />
-  <img align="center" alt="Duy-xUnit" title="xUnit" height="50" width="50" src="./assets/tools/xunit.png" />
-  <img align="center" alt="Duy-Flutter-Test" title="Flutter Test" height="50" width="50" src="./assets/tools/flutter-test.png" />
 </div>
 
 ---
