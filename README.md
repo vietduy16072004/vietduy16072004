@@ -17,7 +17,7 @@
   <img align="center" alt="Duy-PHP" title="PHP" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg">
   <img align="center" alt="Duy-Laravel" title="Laravel" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg">
   <img align="center" alt="Duy-Python" title="Python" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Duy-PyQt5" title="PyQt5" height="50" width="50" src="./assets/tools/pyqt5.png" />
+  <img align="center" alt="Duy-Rust" title="Rust" height="50" width="50" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Rust.svg" />
   <img align="center" alt="Duy-Angular" title="Angular" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg">
   <img align="center" alt="Duy-React" title="React" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
   <img align="center" alt="Duy-NestJS" title="NestJS" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg">
@@ -27,8 +27,6 @@
   <img align="center" alt="Duy-Dart" title="Dart" height="50" width="50" src="./assets/tools/dart.png" />
   <img align="center" alt="Duy-HTML5" title="HTML5" height="50" width="50" src="./assets/tools/html5.png" />
   <img align="center" alt="Duy-CSS3" title="CSS3" height="50" width="50" src="./assets/tools/css3.png" />
-  <img align="center" alt="Duy-Sass" title="Sass" height="50" width="50" src="./assets/tools/sass.png" />
-  <img align="center" alt="Duy-Bootstrap" title="Bootstrap" height="50" width="50" src="./assets/tools/bootstrap.png" />
   <img align="center" alt="Duy-RxJS" title="RxJS" height="50" width="50" src="./assets/tools/rxjs.png" />
 
   <h2>🗄️ Database & Storage</h2>
