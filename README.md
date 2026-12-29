@@ -71,7 +71,7 @@ Public contributions over the past year · [Daily updates](https://github.com/vi
     <td width="50%"><img width="100%" src="./assets/profile/languages.svg" alt="Public code by bytes, C# 31.24%, JavaScript 19.57%, TypeScript 16.27%, Dart 5.64%, PHP 5.25%, HTML 4.47%, Blade 4.37%, Other 13.19%"></td>
   </tr>
   <tr>
-    <td width="50%"><img width="100%" src="./assets/profile/streaks.svg" alt="320 public contributions, current streak in days 3, longest streak in days 7"></td>
+    <td width="50%"><img width="100%" src="./assets/profile/streaks.svg" alt="320 public contributions, current streak in days 0, longest streak in days 7"></td>
     <td width="50%"><a href="https://open.spotify.com/track/0QPdjsMOUhwouq1NS3HwfQ"><img width="100%" src="./assets/profile/spotify.png" alt="Listen to Coming Up Roses by Harry Styles on Spotify"></a></td>
   </tr>
 </table>
